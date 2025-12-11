@@ -1,7 +1,4 @@
-Perfect — here is a fully updated, startup-style README including Option A for the model download section.
-You can copy/paste this directly into your README.md.
 
-⸻
 
 🚀 GoEmotions Text Classifier
 
