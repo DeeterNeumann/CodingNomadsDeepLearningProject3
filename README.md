@@ -82,8 +82,8 @@ README.md                 # Project documentation
 
 1️⃣ Clone the Repository
 
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/DeeterNeumann/CodingNomadsDeepLearningProject3.git
+cd CodingNomadsDeepLearningProject3
 
 
 ⸻
