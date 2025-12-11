@@ -1,0 +1,15 @@
+__pycache__/
+.ipynb_checkpoints/
+*.DS_Store
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+.env/
+*.log
+models/*.pth
+models/*.pt
+go_emotions_models/
+models/
+
